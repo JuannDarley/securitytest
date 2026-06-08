@@ -47,6 +47,7 @@ public class AuthController {
         return ResponseEntity.ok(new LoginResponse(token));
     }
 
+    @PostMapping("/register")
     public ResponseEntity<RegisterUSerResponse> register(@Valid @RequestBody RegisterUserRequest request) {
         User newUser = new User();
         newUser.setPassword(passwordEncoder.encode(request.password()));
