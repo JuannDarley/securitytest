@@ -1,4 +1,4 @@
-package dev.juandarley.security.Controller;
+package dev.juandarley.security.controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;

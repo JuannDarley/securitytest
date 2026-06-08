@@ -1,4 +1,4 @@
-package dev.juandarley.security.Entity;
+package dev.juandarley.security.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
